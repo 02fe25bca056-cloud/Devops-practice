@@ -1,3 +1,3 @@
-print("Welcome to DevOps Lab")
-print("GitHub Practical")
-print("My First New Project")
+print("My DevOps Lab")
+print("Practising GitHub Push")
+print("New Project Successfully Created")
